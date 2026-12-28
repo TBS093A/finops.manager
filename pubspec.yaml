@@ -13,7 +13,7 @@ dependencies:
   intl: ^0.20.3
   mobile_scanner: ^7.5.0
   path: ^1.9.1
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   qr_flutter: ^4.1.0
   uuid: ^4.6.0
   veilid:
